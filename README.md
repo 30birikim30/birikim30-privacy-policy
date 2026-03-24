@@ -1,0 +1,1 @@
+# birikim30-privacy-policy
